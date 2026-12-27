@@ -1,0 +1,8 @@
+services:
+  web:
+    build:
+      context: .
+    image: lugar-com-historia:local
+    ports:
+      - "${PORT:-8080}:8080"
+    restart: unless-stopped
