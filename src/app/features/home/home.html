@@ -1,0 +1,60 @@
+<main class="page">
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Lugar com História — página inicial">
+      <span class="brand-mark" aria-hidden="true">⌖</span>
+      <span>Lugar com História</span>
+    </a>
+    <span class="badge">Em fundação</span>
+  </header>
+
+  <section class="hero" aria-labelledby="titulo">
+    <div class="hero-copy">
+      <p class="eyebrow">Mapa colaborativo e de código aberto</p>
+      <h1 id="titulo">Toda rua tem uma história. A gente quer contá-la.</h1>
+      <p class="lead">
+        Quem foi a pessoa homenageada? De onde veio o nome do bairro? Como a cidade nasceu?
+        O Lugar com História reúne essas respostas num mapa que qualquer pessoa pode consultar —
+        e ajudar a completar, como na Wikipédia.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/Rafasuisso/lugar-com-historia">Ver o projeto no GitHub</a>
+        <a class="button" href="https://github.com/Rafasuisso/lugar-com-historia/blob/main/CONTRIBUTING.md">Como contribuir</a>
+      </div>
+      <p class="legend"><span class="legend-dot" aria-hidden="true"></span> Verde = história registrada, com fontes.</p>
+    </div>
+
+    <div class="map-preview" role="img" aria-label="Ilustração de um mapa com um bairro destacado em verde e um marcador de lugar com história registrada">
+      <div class="street street-a"></div>
+      <div class="street street-b"></div>
+      <div class="street street-c"></div>
+      <div class="district">
+        <span class="pin" aria-hidden="true">⌖</span>
+        <strong>Silveira</strong>
+        <small>primeira ficha em pesquisa</small>
+      </div>
+      <div class="unknown">ainda sem registro<br /><span>quer pesquisar?</span></div>
+    </div>
+  </section>
+
+  <section class="steps" aria-label="Como vai funcionar">
+    @for (step of steps; track step.title) {
+      <article>
+        <h2>{{ step.title }}</h2>
+        <p>{{ step.text }}</p>
+      </article>
+    }
+  </section>
+
+  <section class="status" aria-labelledby="estado">
+    <h2 id="estado">Estado atual</h2>
+    <p>
+      Esta é a fatia de fundação: Angular e Docker desde o início, dados das histórias em arquivos
+      validados por schema e contribuição por pull request. O mapa interativo entra na próxima fatia,
+      começando pelo bairro Silveira, em Belo Horizonte.
+    </p>
+  </section>
+
+  <footer>
+    <p>Código aberto sob MIT · textos das histórias sob CC BY-SA 4.0 · toda afirmação precisa de fonte.</p>
+  </footer>
+</main>
