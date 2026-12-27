@@ -1,0 +1,39 @@
+name: Propor uma nova história
+description: Checklist antes de abrir o PR com a ficha de um lugar.
+title: "[história] "
+labels: ["história"]
+body:
+  - type: input
+    id: lugar
+    attributes:
+      label: Nome do lugar
+    validations:
+      required: true
+  - type: input
+    id: cidade
+    attributes:
+      label: Cidade e UF
+    validations:
+      required: true
+  - type: textarea
+    id: resumo
+    attributes:
+      label: Resumo proposto (3 a 5 linhas)
+      description: Quem foi a pessoa homenageada ou de onde veio o nome?
+    validations:
+      required: true
+  - type: textarea
+    id: fontes
+    attributes:
+      label: Fontes com links
+      description: Cada afirmação do resumo precisa de pelo menos uma fonte.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Antes do PR
+      options:
+        - label: Conferi a ficha contra data/schema/lugar.schema.json
+        - label: Hipóteses e memória oral estão marcadas como tais
+        - label: Não incluí dados pessoais de ninguém

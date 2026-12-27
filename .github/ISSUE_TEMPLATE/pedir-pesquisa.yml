@@ -1,0 +1,29 @@
+name: Pedir pesquisa de um lugar
+description: Peça ajuda para descobrir a história de uma rua, bairro, praça ou cidade.
+title: "[pesquisa] "
+labels: ["pesquisa", "história"]
+body:
+  - type: input
+    id: lugar
+    attributes:
+      label: Nome do lugar
+      placeholder: Ex.: Rua Exemplo, Bairro Exemplo
+    validations:
+      required: true
+  - type: input
+    id: cidade
+    attributes:
+      label: Cidade e UF
+      placeholder: Ex.: Belo Horizonte, MG
+    validations:
+      required: true
+  - type: textarea
+    id: sabe
+    attributes:
+      label: O que você já sabe?
+      description: Qualquer pista ajuda — época, homenageado provável, nome anterior.
+  - type: textarea
+    id: procurou
+    attributes:
+      label: Onde você já procurou?
+      description: Links, leis, arquivos, jornais ou pessoas consultadas.
